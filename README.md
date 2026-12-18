@@ -4,7 +4,7 @@
 
 ## Start here
 
-**New to this? Start with HQ (about 30 minutes, mostly the AI interviewing you).** Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/releases/latest/download/HQ-vault-kit.zip)**, unzip it into your OneDrive, Google Drive, iCloud Drive or Dropbox folder, open the `HQ` folder in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab), and say:
+**New to this? Start with HQ (about 30 minutes, mostly the AI interviewing you).** Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/raw/main/kit/HQ-vault-kit.zip)**, unzip it into your OneDrive, Google Drive, iCloud Drive or Dropbox folder, open the `HQ` folder in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab), and say:
 
 ```
 read SETUP.md and build my vault
