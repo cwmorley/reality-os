@@ -36,7 +36,7 @@ Take care of me: arrive informed, tell the truth, attend to the real stakes, hel
 (From setup: school or work rules the AI must follow exactly, and anything it must never write for me.)
 
 ## Boundaries
-(From setup: topics to stay out of, and what never gets saved or leaves this computer.)
+(From setup: topics to stay out of, and what never gets saved.)
 
 ## My corrections
 (Dated. Each time I correct how the AI works, it adds a line and changes the behavior.)

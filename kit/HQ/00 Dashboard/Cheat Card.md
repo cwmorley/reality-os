@@ -9,7 +9,7 @@
 | **absorb** + phone export | Files everything you captured on your phone. |
 | **stuck** + what | A tiny first step and a 15-minute timer. |
 | **with me** | Body-double mode while you work. |
-| **money** + what, amount | Logs it and updates your totals. |
+| **money** + what, amount | Logs it and updates your totals (if you track money). |
 | **park** + idea | Saved for later without derailing today. |
 | **decide** + what | Records a decision so you don't re-argue it with yourself. |
 | **insight** + what | Saves a lesson. |

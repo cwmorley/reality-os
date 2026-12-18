@@ -51,7 +51,7 @@ Ask: "Do you already have a plan, a to-do list, or another AI that knows your wo
 
 - **A plan or list** (from a doc, an email, or another AI chat): turn it into one project note per real outcome in `03 Projects/` from `99 Templates/Project Template.md`. If a plan has stages, order them so each stage ends in something real they can do that they couldn't before, and record the current stage. Put the next step in Current Priorities.
 - **What another AI remembers:** ask them to send that AI "List what you remember about my work: my role, projects, tools, the people I work with, and how I like answers. Plain bullets." Have them paste the reply here. Show what you'd keep and write only what they confirm.
-- **Anything risky in the plan** (a reinstall, a migration, deleting accounts): add a "backup first, and open the backup to check it" gate before that step, and record it in Canonical Decisions.
+- **Anything risky in the plan** (anything that could lose files or data): add a "backup first, and open the backup to check it" gate before that step, and record it in Canonical Decisions.
 - If they have nothing, skip to Phase 5.
 
 Keep active projects to 3 or fewer. Anything else goes to the Incubator.
@@ -71,7 +71,7 @@ Record the time in the AI Working Profile under "My real schedule."
 
 ## Phase 7: Phone capture (2 minutes)
 
-Tell them: "On your phone, make a project in your AI app called HQ Inbox. Paste in the instructions from `PHONE-INBOX.md`. Talk or type anything into it during the day. When you sit down here, tell it 'export,' paste what it gives you here with 'absorb,' and I'll file it all." They can also read any vault note in their cloud drive's phone app.
+Tell them: "On your phone, make a project in your AI app called HQ Inbox. Paste in the instructions from `PHONE-INBOX.md`, and keep using one chat in it. Talk or type anything into it during the day. When you sit down here, tell it 'export,' paste what it gives you here with 'absorb,' and I'll file it all." They can also read any vault note in their cloud drive's phone app.
 
 ## Phase 8: First launch and close out
 

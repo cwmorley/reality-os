@@ -30,7 +30,7 @@ Read [`FOR-SOMEONE-ELSE.md`](./FOR-SOMEONE-ELSE.md) first. It's short, and it's 
 
 ## What's been tested
 
-One person, a friend of the maintainer, set HQ up on their own from one email, in ChatGPT, with no help, and was still using it days later. That's one person, not a stranger, so it's a start, not proof. [VALIDATION.md](../VALIDATION.md#hq-kit-probes) lists what's being tested next.
+One person, a friend of the maintainer, set up an earlier version of HQ on their own from one email, in ChatGPT, with no help, and reported that it's working for them. That's one self-reported friend, not a stranger and not a recorded run, so it's a start, not proof. [VALIDATION.md](../VALIDATION.md#hq-kit-probes) lists what's being tested next.
 
 ## Maintainers
 

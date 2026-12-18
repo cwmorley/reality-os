@@ -16,7 +16,7 @@ jobs:
           tmp="$(mktemp -d)"
           unzip -q kit/HQ-vault-kit.zip -d "$tmp"
           diff -r kit/HQ "$tmp/HQ" && echo "kit/HQ-vault-kit.zip matches kit/HQ"
-      - name: No personal placeholders left filled in
+      - name: The kit ships unfilled (setup placeholders still present)
         run: |
           grep -q 'status: not-built' "kit/HQ/_AI Context/AI Working Profile.md"
           grep -q '\[OWNER\]' kit/HQ/AGENTS.md
