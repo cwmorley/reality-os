@@ -1,5 +1,7 @@
 # Reality OS starter (Windows, v0.1.1)
 
+> **Looking for the simple path?** [HQ](../kit/README.md) is one zip, works with whichever AI app you already use, and needs no installer. This starter is the advanced option: Git history and two AIs on one vault.
+
 A starter vault for one person on Windows: a folder of plain Markdown notes that Claude and ChatGPT both work in, under the same five rules. Obsidian is how you read it. Git keeps a history of every change to your notes, so any change can be undone, and an hourly backup saves the vault and can copy it to a private GitHub repository. Git can't undo things that leave your computer, such as a sent email, which is why rule 4 has the AI ask every time.
 
 What it's designed to do (these are what it's being tested on; see rows S1 to S7, and A1 and A2 for adopting, in [VALIDATION.md](../VALIDATION.md)):
@@ -54,7 +56,7 @@ Prefer to do it by hand? See [Installing by hand](#installing-by-hand).
 3. Leave the permission mode on its default, **Manual**, which asks before every edit. The vault already lets Claude run Git and its check scripts without asking, so the prompts you see are about your notes. Even the small logging edits show a prompt; approve them.
 4. Type: `Read _system/SETUP.md and follow it.`
 
-Claude asks eight short questions about your work, one at a time. First it offers a head start: if another AI already knows things about your work, or you keep work files in folders, Claude can use those to fill in some answers for you to confirm. Each answer becomes a change that Claude shows you in an approval prompt. Approving it there is all you need to do.
+Claude asks nine short questions about your work, one at a time. First it offers a head start: if another AI already knows things about your work, or you keep work files in folders, Claude can use those to fill in some answers for you to confirm. Each answer becomes a change that Claude shows you in an approval prompt. Approving it there is all you need to do.
 
 ### 3. Open it in Obsidian
 

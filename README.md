@@ -4,7 +4,15 @@
 
 ## Start here
 
-**New to this? Set up a vault on Windows (about 75 minutes, mostly the AI interviewing you).** Open PowerShell and paste:
+**New to this? Start with HQ (about 30 minutes, mostly the AI interviewing you).** Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/raw/main/kit/HQ-vault-kit.zip)**, unzip it into your OneDrive, Google Drive, iCloud Drive or Dropbox folder, open the `HQ` folder in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab), and say:
+
+```
+read SETUP.md and build my vault
+```
+
+No installer, no Git, no Obsidian, and you don't need to understand how it works. It works on Windows or Mac, with whichever of the two apps you already use. See the **[HQ guide](./kit/README.md)**. Setting it up for someone else? Read **[this first](./kit/FOR-SOMEONE-ELSE.md)**.
+
+**Want Git history and both AIs on one vault? Use the advanced starter (Windows, about 75 minutes).** Open PowerShell and paste:
 
 ```powershell
 irm https://raw.githubusercontent.com/cwmorley/reality-os/main/starter/install.ps1 | iex
@@ -22,7 +30,7 @@ See [Already have a vault?](./starter/README.md#already-have-a-vault-alpha) in t
 
 **Stuck, or want to say how it's going?** [Open an issue](https://github.com/cwmorley/reality-os/issues/new/choose): there's one form for install problems and one for feedback. Nothing in your vault is ever sent here, so this is the only way we find out what works.
 
-The starter is new and hasn't yet been tested with real users; [VALIDATION.md](./VALIDATION.md#starter-kit-probes) lists what's still being tested.
+**What's been tested with real people:** one person, a friend of the maintainer, set HQ up alone from one email and kept using it. Nobody has yet run the advanced starter end to end. [VALIDATION.md](./VALIDATION.md#hq-kit-probes) lists what's still being tested.
 
 ---
 
@@ -52,7 +60,8 @@ The transferable result is not merely a set of Markdown schemas. It is a practic
 - **[`ARCHITECTURE.md`](./ARCHITECTURE.md)** explains bounded anchor-based context loading, cooperative write governance, cross-agent question routing, epistemic provenance, trust boundaries, and the reference deployment.
 - **[`VALIDATION.md`](./VALIDATION.md)** defines a falsification matrix and separates behavior that has measured evidence from behavior that is specified but not yet empirically tested.
 - **[`examples/`](./examples/)** contains genericized templates of the runtime dispatcher, write-lock contract and state, question-outbox contract, and canonical operational queue.
-- **[`starter/`](./starter/)** is the Windows starter described in [Start here](#start-here). It applies four of the habits below (read before writing, show before changing, label what's known, keep a trail) to one person's notes.
+- **[`kit/`](./kit/)** is HQ, the simple path described in [Start here](#start-here): one folder an AI keeps for one person, with no installer. It applies the same habits plus the daily loop that makes people keep using it.
+- **[`starter/`](./starter/)** is the advanced Windows starter described in [Start here](#start-here). It applies four of the habits below (read before writing, show before changing, label what's known, keep a trail) to one person's notes.
 - **[`integrations/n8n/`](./integrations/n8n/)** contains an optional handoff framework for getting ready outbox items to their assigned reviewer. The first version is a tested synthetic planner and a dry-run n8n example; live scheduling, agent dispatch, and receipt storage are not implemented.
 
 ## What this looks like in practice
