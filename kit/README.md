@@ -1,10 +1,10 @@
-# Reality OS HQ (the simple path)
+# Reality OS HQ (the simple path), v0.1.0
 
 HQ is a vault an AI keeps for you: a folder of plain notes on your computer, in a folder your cloud drive already syncs. You talk to it in a few words (**launch**, **dump**, **stuck**, **shutdown**, **weekly**), and it captures everything, keeps track of what's open, and hands you one next step at a time. You don't need Git, Obsidian, an installer, or to understand how it works.
 
 ## Get it
 
-1. Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/raw/main/kit/HQ-vault-kit.zip)**.
+1. Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/releases/latest/download/HQ-vault-kit.zip)**.
 2. Unzip it into your OneDrive, Google Drive, iCloud Drive, or Dropbox folder.
 3. Open the `HQ` folder in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab, Local).
 4. Say: `read SETUP.md and build my vault`
@@ -34,4 +34,4 @@ One person, a friend of the maintainer, set up an earlier version of HQ on their
 
 ## Maintainers
 
-The zip must match the `HQ/` folder. After changing anything in `HQ/`, rebuild it from the `kit` folder with `rm -f HQ-vault-kit.zip && zip -r -X HQ-vault-kit.zip HQ`. The `hq kit` check fails if they differ.
+Each release attaches the zip; the README links to the latest release. Versions and changes are in [CHANGELOG.md](../CHANGELOG.md). The zip must match the `HQ/` folder. After changing anything in `HQ/`, rebuild it from the `kit` folder with `rm -f HQ-vault-kit.zip && zip -r -X HQ-vault-kit.zip HQ`. The `hq kit` check fails if they differ.
