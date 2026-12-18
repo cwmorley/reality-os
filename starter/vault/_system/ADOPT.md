@@ -59,7 +59,7 @@ If you create a note they didn't have, use these structures:
 2. **CLAUDE.md.** If `_proposals/claude/CLAUDE.reality-os.md` exists, the owner had their own file. Show them the one line it adds (`@AGENTS.md`) and save it only if they approve.
 3. **`.claude/settings.json`.** If `_proposals/claude/settings.reality-os.json` exists, merge its `allow` list into theirs, show the result, and save it only if they approve.
 4. **House style.** Replace the House style section in AGENTS.md with the format they chose in step 3: frontmatter fields, heading order, link style, date format and tags, in a few lines. New notes follow it. Existing notes are not reformatted, unless the owner asks with the **Tidy a folder** prompt.
-5. **How to work with me** and **Never share.** Always ask these two (SETUP.md questions 5 and 6), even if the vault seems to answer them, because they are rules.
+5. **How to work with me**, **Never share** and **What taking care of me looks like.** Always ask these three (SETUP.md questions 5, 6 and 7), even if the vault seems to answer them, because they are rules.
 6. If they have no about-me note, ask SETUP.md questions 1, 2 and 4 for it.
 
 Commit after each item with `claude: adopt - <short name>`.

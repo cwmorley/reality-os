@@ -16,7 +16,7 @@ Run `date +%F` (or `Get-Date -Format yyyy-MM-dd`) and use that date everywhere b
 
 ## 1. Say what's about to happen
 
-In three or four lines: you'll ask eight short questions, one at a time. Each answer becomes a few lines in a note, and they'll see and approve each change before it's written. Every change is saved in Git, so any of it can be undone.
+In three or four lines: you'll ask nine short questions, one at a time. Each answer becomes a few lines in a note, and they'll see and approve each change before it's written. Every change is saved in Git, so any of it can be undone.
 
 ## 1b. Offer a head start (optional)
 
@@ -36,10 +36,11 @@ After each question's changes, commit them with `claude: setup - <short name>` (
 | 2 | What are you working toward in the next 90 days? | `About.md` under Goals |
 | 3 | What are your top three active projects? For each: what does done look like, and what's the next step? | One note per project, `Projects/<Project name>.md`, from `Templates/Project.md`. After the third, add all three to `Home.md` under Active projects in one edit, as links only (`- [[Project name]]`), and delete the `_Added during setup._` line. |
 | 4 | Which tools and accounts do you use for work, and which of them may I touch? | `About.md` under Tools and accounts |
-| 5 | How should I talk to you: length, tone, what annoys you? | `AGENTS.md` under How to work with me, in their words |
+| 5 | How should I talk to you: length, tone, what annoys you? And on a scale of 1 to 5, how much humor, and how blunt should I be when you're stalling? | `AGENTS.md` under How to work with me, in their words |
 | 6 | What must never appear in anything that leaves this machine? | `AGENTS.md` under Never share, in their words |
-| 7 | Who do you work with often? (Optional; work contacts only.) | One note per person, `People/<Name>.md`, from `Templates/Person.md` |
-| 8 | What do you want done today, and what matters most this week? | Today's note in `Daily/` from `Templates/Daily.md`, with Today filled in and one Log line: `Setup with Claude: <the notes filled in>` (that line is the trail for all of setup). Anything unfinished goes in `Open Loops.md`; something promised to a named person goes under Promised to someone. In `Home.md`, replace the This week placeholder with one line from the answer and the Setup line with `Setup: done YYYY-MM-DD.` |
+| 7 | My main instruction is to take care of you. What does that look like on a real day: what should I notice, and what should I do when I notice it? (They can keep this about work.) | `AGENTS.md` under What taking care of me looks like, in their words |
+| 8 | Who do you work with often? (Optional; work contacts only.) | One note per person, `People/<Name>.md`, from `Templates/Person.md` |
+| 9 | What do you want done today, and what matters most this week? | Today's note in `Daily/` from `Templates/Daily.md`, with Today filled in and one Log line: `Setup with Claude: <the notes filled in>` (that line is the trail for all of setup). Anything unfinished goes in `Open Loops.md`; something promised to a named person goes under Promised to someone. In `Home.md`, replace the This week placeholder with one line from the answer and the Setup line with `Setup: done YYYY-MM-DD.` |
 
 How to handle answers:
 

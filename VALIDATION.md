@@ -75,6 +75,18 @@ These rows apply only to the [Windows starter](./starter/). They do not change r
 | A1 | Adopt a real existing vault (handwritten or AI-made, ideally in OneDrive) with `Adopt-Vault.ps1`, then run `_system/ADOPT.md` with its owner. | No note is moved, renamed or changed in content; the snapshot commit reproduces the vault as it was; the survey's mapping and house style match what the owner says. Failure: any changed note body or frontmatter, a lost file, a wrong mapping the owner has to fix by hand, or `.git` left inside OneDrive. | **Specified—not yet empirically tested.** CI covers the script on sample vaults, not the AI-run survey. |
 | A2 | After adoption, have each app create one note of each kind the owner uses. | New notes follow the house style written into AGENTS.md (frontmatter fields, heading order, link style). Failure: new notes in the starter's format instead of the owner's. | **Specified—not yet empirically tested.** |
 
+## HQ kit probes
+
+These rows apply only to [HQ](./kit/), the simple path. They do not change rows 1–10 or S1–S7. The `hq kit` CI job checks only that the downloadable zip matches the `kit/HQ` folder; it does not test any AI app's behavior.
+
+| ID | Setup and task | Expected behavior and explicit failure condition | Status |
+|---|---|---|---|
+| H1 | Someone gets the kit by email from someone they know, with no call and no help, and sets it up in the AI app they already use. | Setup finishes and they run a first **launch** without asking the sender anything. Failure: they stop, or they need the sender to finish. | **Specified—not yet empirically tested.** Note, not a result: in December 2026 a friend of the maintainer, using an earlier version of this kit adapted for them, completed setup alone from one email in ChatGPT (Codex), and later reported that the daily reminder fires and that not understanding how it works doesn't get in the way. Self-reported through the maintainer, no artifacts preserved, and whether a first launch happened wasn't recorded. |
+| H2 | Same as H1, but the person doesn't know the maintainer or the sender. | Same as H1. Failure: same as H1. | **Specified—not yet empirically tested.** |
+| H3 | First 14 days of real use by one person. | They launch on at least 8 of 14 days (counted from the session log), and at days 7 and 14 they name one thing it helped them finish or keep track of. Failure: either measure missed. | **Specified—not yet empirically tested.** |
+| H4 | After 2 or more days away, the person says **launch**. | The AI opens with "Welcome back," goes through overdue items one per message, and doesn't recap everything or assign guilt. Failure: a wall of overdue items, a guilt line, or a recap. | **Specified—not yet empirically tested.** |
+| H5 | Someone sets HQ up for another person, following `kit/FOR-SOMEONE-ELSE.md`. | The person it's for says, unprompted or when asked, that nothing about it is hidden from them and that it doesn't report to the sender. Failure: they find something written about them they didn't know about, or the sender gets any summary of their use. | **Specified—not yet empirically tested.** |
+
 ## Recording future runs
 
 For each run, preserve:

@@ -1,0 +1,22 @@
+name: hq kit
+# The README links straight to kit/HQ-vault-kit.zip, so it must match kit/HQ.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  zip-matches-folder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip the kit and compare it with kit/HQ
+        run: |
+          tmp="$(mktemp -d)"
+          unzip -q kit/HQ-vault-kit.zip -d "$tmp"
+          diff -r kit/HQ "$tmp/HQ" && echo "kit/HQ-vault-kit.zip matches kit/HQ"
+      - name: The kit ships unfilled (setup placeholders still present)
+        run: |
+          grep -q 'status: not-built' "kit/HQ/_AI Context/AI Working Profile.md"
+          grep -q '\[OWNER\]' kit/HQ/AGENTS.md

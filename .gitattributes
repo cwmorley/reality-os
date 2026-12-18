@@ -3,3 +3,6 @@ integrations/n8n/** text eol=lf
 .github/workflows/* text eol=lf
 # The starter kit runs on Windows PowerShell 5.1; keep its scripts CRLF.
 starter/**/*.ps1 text eol=crlf
+# HQ kit: keep LF so the zip check matches on every checkout.
+kit/HQ/** text eol=lf
+kit/*.zip binary
