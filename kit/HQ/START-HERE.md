@@ -29,3 +29,6 @@ Make a project in your AI app called **HQ Inbox**, paste in the instructions fro
 
 ## The deal
 Give it two weeks. If you launch at least four days a week and it helps with at least one real thing, it's working. If something about it bugs you, tell HQ, and it'll change how it works and write the change down.
+
+---
+HQ kit v0.1.0 (2026-12-18), from Reality OS: https://github.com/cwmorley/reality-os

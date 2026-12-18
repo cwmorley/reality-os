@@ -1,4 +1,4 @@
-# Reality OS starter (Windows, v0.1.1)
+# Reality OS starter (Windows, v0.2.0)
 
 > **Looking for the simple path?** [HQ](../kit/README.md) is one zip, works with whichever AI app you already use, and needs no installer. This starter is the advanced option: Git history and two AIs on one vault.
 
