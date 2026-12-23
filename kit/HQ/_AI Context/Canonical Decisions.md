@@ -13,8 +13,8 @@ These are settled. Don't reopen them without new evidence, and if you do reopen 
 **Why:** It's what made the system HQ was modeled on worth using.
 
 ## The vault lives in one synced folder and the AI keeps it
-**Decision:** HQ is a folder of Markdown files kept by the AI app the owner chose at setup, inside a cloud-synced folder, so it's backed up and readable from their phone. Text only, never photos, video, or audio. Nothing is ever deleted; finished material moves to `11 Archive`.
-**Why:** Plain chats forget. A synced folder persists, survives a dead laptop, and belongs to the owner. Text only keeps it tiny. Cloud version history plus never-delete is the undo.
+**Decision:** HQ is a folder of Markdown files kept by the AI app the owner chose at setup, inside a cloud-synced folder, so it's readable from their phone. Text only, never photos, video, or audio. Nothing is ever deleted; finished material moves to `11 Archive`.
+**Why:** Plain chats forget. A synced folder makes notes available across devices. Text only keeps it tiny. Check version history and a separate backup before relying on recovery.
 
 ## One step at a time
 **Decision:** Launch always gives one next step. A good day is launching and doing one step. Days are counted, not streaks.

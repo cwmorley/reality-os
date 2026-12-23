@@ -2,6 +2,19 @@
 
 Copy one of these into Claude or ChatGPT. They work the same in both apps.
 
+## Control this chat
+
+| Say | What happens |
+|---|---|
+| **pin Project.md** / **show pins** / **unpin Project.md** | Keep a source handy for this chat. Say **remember this pin** to review a permanent reference. |
+| **look up** + question / **show sources** | Check the answer against the original notes. |
+| **lookups off** / **lookups on** | Pause or resume extra searches. |
+| **notes off** / **notes on** | Stop or resume all vault use in this chat. |
+| **off the record** / **back on record** | Skip saving or acting on this part. The chat provider may retain it. |
+| **review changes** / **undo** | See what could be filed or how to reverse an edit. |
+
+Try **Look up the current deadline. Show sources. Did anyone approve the change?** If two notes disagree, expect a question before any edits. For an adopted vault use the paths mapped in `_system/vault.json` throughout these prompts. A request to review or look up information stays in chat.
+
 ## Start my day
 
 > Start of day. Read AGENTS.md, Home.md, Open Loops.md, the newest Daily note and `git log -10 --oneline`. Create today's Daily note from Templates/Daily.md. Then tell me in under 10 lines: what's open, what's due or overdue, and the one thing you'd do first and why.
@@ -16,7 +29,7 @@ Then later:
 
 ## Wrap up
 
-> Wrap up. Add to today's Daily note what changed today, move anything unfinished into Open Loops.md, and update the Next step on any project that moved. Then commit.
+> Wrap up. Add to today's Daily note what changed today, move anything unfinished into Open Loops.md, and update the Next step on any project that moved. Verify each edit before committing. Leave me one next step for the next workday.
 
 ## Learn my voice
 

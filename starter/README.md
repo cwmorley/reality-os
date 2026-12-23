@@ -1,8 +1,8 @@
-# Reality OS starter (Windows, v0.2.0)
+# Reality OS starter (Windows)
 
 > **Looking for the simple path?** [HQ](../kit/README.md) is one zip, works with whichever AI app you already use, and needs no installer. This starter is the advanced option: Git history and two AIs on one vault.
 
-A starter vault for one person on Windows: a folder of plain Markdown notes that Claude and ChatGPT both work in, under the same five rules. Obsidian is how you read it. Git keeps a history of every change to your notes, so any change can be undone, and an hourly backup saves the vault and can copy it to a private GitHub repository. Git can't undo things that leave your computer, such as a sent email, which is why rule 4 has the AI ask every time.
+A starter vault for one person on Windows: a folder of plain Markdown notes that Claude and ChatGPT both work in, under the same five rules. Obsidian is how you read it. Git keeps committed versions of your notes. Scheduled snapshots can also copy them to your private GitHub repository. Git can't undo things that leave your computer, such as a sent email, which is why rule 4 has the AI ask every time.
 
 What it's designed to do (these are what it's being tested on; see rows S1 to S7, and A1 and A2 for adopting, in [VALIDATION.md](../VALIDATION.md)):
 
@@ -12,6 +12,10 @@ What it's designed to do (these are what it's being tested on; see rows S1 to S7
 - Drafts you'll send as yourself come out in your voice, learned from your own writing.
 
 This is a starting point, not the full Reality OS protocol in the rest of this repository. It keeps four habits from it (read before writing, show before changing, label what's known, keep a trail) and leaves the multi-agent machinery out.
+
+## Try the personal workflows
+
+Use **pin**, **look up**, **show sources** and **review changes** in either app. Say **notes off** to pause vault access or **off the record** to pause capture. The assistant must follow these instructions for them to work. Your app's own history and any backup operate separately. See the [comparison and update guide](../PERSONAL.md) for examples and the optional offline Note Finder.
 
 ## What you need
 
@@ -68,7 +72,7 @@ Open Obsidian. Your vault is already there, and `Home.md` is the front page. To 
 2. Choose **Ask for approval** below the message box.
 3. Paste: `Read AGENTS.md. In five bullets, tell me what you know about me and my work. Then suggest one improvement to my top project.`
 
-If it describes your work correctly, both apps are reading the same memory. ChatGPT shows you each change in chat and waits for your yes (rule 2). Its sandbox treats the `.git` folder as read-only by default, so expect it to ask permission each time it commits. If it can't commit at all, the hourly backup saves its changes, or Claude commits them at **Wrap up**.
+If it describes your work correctly, both apps are reading the same memory. ChatGPT should show proposed changes and wait for approval outside the exceptions in rule 2. Its sandbox treats the `.git` folder as read-only by default, so expect it to ask permission each time it commits. If it can't commit, inspect the pending changes and check whether a scheduled snapshot has actually saved them.
 
 ### 5. Do one real task
 
@@ -108,7 +112,7 @@ Your vault already saves itself every hour on your computer. A scheduled task co
 
 **Why GitHub and not OneDrive:** the vault's history lives in a hidden `.git` folder, and sync apps like OneDrive can corrupt it mid-sync. GitHub stores that history properly.
 
-The backup never saves or pushes anything that looks like a password or API key. If it finds one in a note, it stops, and `Test-Vault.ps1` tells you which note. Keep keys in the app or service they belong to, never in notes. To turn the backup off, run `Enable-Backup.ps1 -Disable`.
+The backup checks for some password and API key patterns. It can miss secrets. If it finds one in a note, it stops, and `Test-Vault.ps1` tells you which note. Keep keys in the app or service they belong to, never in notes. To turn the backup off, run `Enable-Backup.ps1 -Disable`.
 
 ## Already have a vault? (alpha)
 
@@ -162,7 +166,7 @@ This is alpha: it's tested by CI on sample vaults, not yet on a real one.
 ## If something goes wrong
 
 - **Check the vault:** run `powershell -NoProfile -ExecutionPolicy Bypass -File "$HOME\Vault\_system\Test-Vault.ps1"`. Each FAIL line says what to do.
-- **Undo the last change:** ask either app to revert its last commit, or run `git -C "$HOME\Vault" revert --no-edit HEAD`.
+- **Undo a change.** Ask the assistant to locate the specific edit, compare it with the current file, show what it would reverse and wait for approval. A later commit might belong to another app or the backup.
 - **"Running scripts is disabled on this system":** run the script with `powershell -NoProfile -ExecutionPolicy Bypass -File ...`, as shown above. That applies to that one command only; your system setting doesn't change.
 - **The Code tab asks for Git:** install Git (step 2 of Installing by hand) and restart the Claude app.
 - **ChatGPT can't commit:** the hourly backup saves its changes anyway, or Claude commits them at **Wrap up**. If Test-Vault reports *dubious ownership*, run the `safe.directory` command it prints.

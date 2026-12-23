@@ -1,6 +1,8 @@
 # Reality OS
 
-**A shared memory and rulebook for Claude and ChatGPT, kept in an Obsidian vault on your own computer.** Both apps read your work, follow your rules, write in your voice and learn from your corrections. They show you every change before they make it, Git keeps the full history, and an hourly backup can copy the vault to your own private GitHub repository. It's built on an open protocol for multiple AIs working safely on the same notes, described [below](#the-protocol-behind-it).
+**Keep a decision from getting lost between conversations.** Reality OS gives you a folder of plain notes and shared instructions for your AI assistants. Ask what changed, see where the answer came from and leave one clear next step for the next workday.
+
+Try the [free HQ kit](./kit/README.md) with one assistant, or use the Windows starter for Git history and two assistants. Both include [personal workflows and upgrade instructions](./PERSONAL.md). HQ can file routine updates with your permission. The starter asks before most edits and has four narrow logging exceptions. Your assistant and sync provider control their own data handling.
 
 ## Start here
 

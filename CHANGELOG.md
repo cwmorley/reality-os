@@ -2,6 +2,12 @@
 
 Reality OS is versioned per release tag (`vX.Y.Z`). Each entry lists the version of each part it ships. The README links to the HQ zip on main; the zip at any tag is the kit as of that release.
 
+## Unreleased
+
+- HQ and the Windows starter now share personal controls for source checks, saved pins, notes and lookup settings, off-the-record requests, change review and undo. Existing installations can use the [upgrade guide](./PERSONAL.md).
+- HQ includes an optional offline Note Finder for selected text files. The example compares an approved deadline with a later proposal. It needs no account.
+- Both decision templates start as proposed. A newer file alone cannot settle a conflict. The five Windows starter rules and installer remain unchanged.
+
 ## v0.2.0 (2026-12-18)
 
 - **HQ kit v0.1.0 (new):** the simple path. One folder an AI keeps for one person, opened in ChatGPT (Codex) or Claude (Code tab) with "read SETUP.md and build my vault." No installer, Git or Obsidian. Includes `FOR-SOMEONE-ELSE.md` for setting it up for another person. Download: `kit/HQ-vault-kit.zip`.

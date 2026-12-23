@@ -1,6 +1,6 @@
 # Setup (for the AI to follow)
 
-You are setting up this vault with its owner. It takes about 30 to 40 minutes. Follow these steps in order. Use plain language: the owner has not used a setup like this before. Get approval as AGENTS.md rule 2 says. Run every command below exactly as written, from the vault folder.
+You are setting up this vault with its owner. It takes about 30 to 40 minutes. Follow these steps in order. Use plain language: the owner has not used a setup like this before. Get approval as AGENTS.md rule 2 says. Use reviewed setup commands from the vault folder. Check Personal controls before writing anything. Before the interview, explain app retention and any configured remote backup. Ask for categories to exclude, never examples containing sensitive data.
 
 ## 0. Check the vault
 
@@ -51,7 +51,7 @@ How to handle answers:
 
 ## 3. Check
 
-1. Run `git status --short` and `git log -5 --oneline` and show both. If anything is uncommitted, say so and commit it.
+1. Run `git status --short` and `git log -5 --oneline` and show both. If anything is uncommitted, identify its owner first. Stop on unrelated changes. Commit only your approved files.
 2. Run `powershell -NoProfile -ExecutionPolicy Bypass -File _system/Test-Vault.ps1` again. Every line should say PASS. Show the owner the result.
 
 ## 4. Offer one correction
