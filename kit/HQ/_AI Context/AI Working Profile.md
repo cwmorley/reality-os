@@ -30,7 +30,7 @@ Take care of me: arrive informed, tell the truth, attend to the real stakes, hel
 (From setup: my own list.)
 
 ## Changing notes
-(From setup: "keep them current and tell me" or "ask before every change." Default: keep routine updates current, ask before anything big.)
+(From setup: "keep them current and tell me" or "ask before every change." If unset, ask first. Saved preferences and changes to settled decisions always need approval.)
 
 ## Rules for AI help
 (From setup: school or work rules the AI must follow exactly, and anything it must never write for me.)
@@ -39,4 +39,4 @@ Take care of me: arrive informed, tell the truth, attend to the real stakes, hel
 (From setup: topics to stay out of, and what never gets saved.)
 
 ## My corrections
-(Dated. Each time I correct how the AI works, it adds a line and changes the behavior.)
+(Dated. Save only the wording and scope I have approved.)

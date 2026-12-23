@@ -1,6 +1,6 @@
 # Adopting an existing vault (ALPHA, for the AI to follow)
 
-This vault existed before Reality OS. The owner's notes, folders and format come first. Your job is to learn how this vault is organized, map Reality OS onto it, and add the rules, without moving, renaming or rewriting their notes. It takes about 30 to 45 minutes. Get approval as AGENTS.md rule 2 says, and run every command below exactly as written, from the vault folder.
+This vault existed before Reality OS. The owner's notes, folders and format come first. Your job is to learn how this vault is organized, map Reality OS onto it, and add the rules, without moving, renaming or rewriting their notes. It takes about 30 to 45 minutes. Get approval as AGENTS.md rule 2 says, and use reviewed adoption steps from the vault folder. Agree on excluded areas before inspecting the vault. Skip private and identity records. If a path or permission is unclear, stop and ask.
 
 The snapshot commit `adopt: before Reality OS` holds the vault as it was before Reality OS, so any of this can be undone.
 
@@ -55,7 +55,7 @@ If you create a note they didn't have, use these structures:
 
 1. **AGENTS.md.**
    - If Adopt-Vault created it, rewrite only its "At the start of every session" and "Where things go" sections so they name this vault's real notes and folders, and the four exemptions in rule 2 so they name the real daily-notes folder, inbox and corrections file.
-   - If the owner already had an AGENTS.md, merge instead. Keep all of their content, and add the Reality OS sections from `_proposals/claude/AGENTS.reality-os.md`, with the five starter rules worded exactly as there. Show the whole result before saving.
+   - If the owner already had an AGENTS.md, merge instead. Keep all of their content, and add the Reality OS sections from `_proposals/claude/AGENTS.reality-os.md`, including Personal controls and the five starter rules worded exactly as there. Preserve any existing pins and stricter limits. Resolve conflicts with the owner before writing. Show the whole result before saving.
 2. **CLAUDE.md.** If `_proposals/claude/CLAUDE.reality-os.md` exists, the owner had their own file. Show them the one line it adds (`@AGENTS.md`) and save it only if they approve.
 3. **`.claude/settings.json`.** If `_proposals/claude/settings.reality-os.json` exists, merge its `allow` list into theirs, show the result, and save it only if they approve.
 4. **House style.** Replace the House style section in AGENTS.md with the format they chose in step 3: frontmatter fields, heading order, link style, date format and tags, in a few lines. New notes follow it. Existing notes are not reformatted, unless the owner asks with the **Tidy a folder** prompt.
