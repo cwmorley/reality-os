@@ -1,18 +1,30 @@
 # Reality OS
 
-**Keep a decision from getting lost between conversations.** Reality OS gives you a folder of plain notes and shared instructions for your AI assistants. Ask what changed, see where the answer came from and leave one clear next step for the next workday.
+**Personal continuity for an AI-native life.**
 
-Try the [free HQ kit](./kit/README.md) with one assistant, or use the Windows starter for Git history and two assistants. Both include [personal workflows and upgrade instructions](./PERSONAL.md). HQ can file routine updates with your permission. The starter asks before most edits and has four narrow logging exceptions. Your assistant and sync provider control their own data handling.
+At ten you saved an estimate. Twenty-four minutes later the printer told you delivery costs extra. At eleven you opened a different chat. How much of that morning do you have to explain again?
+
+Reality OS gives you a folder of plain notes and shared instructions for your AI assistants. You choose when to leave a checkpoint, what stays private and which decisions change.
+
+| Say this | What you get |
+|---|---|
+| **Log it.** | A short checkpoint in the project’s existing log, subject to your edit settings. An open question can stay open. |
+| **Catch me up.** | What changed since the last agreed checkpoint, what still holds, where the record stops and one next step. |
+| **What does this change?** | A check on the work that relied on a specific claim. Both questions leave your files untouched. |
 
 ## Start here
 
-**New to this? Start with HQ (about 30 minutes, mostly the AI interviewing you).** Download **[HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/raw/main/kit/HQ-vault-kit.zip)**, unzip it into your OneDrive, Google Drive, iCloud Drive or Dropbox folder, open the `HQ` folder in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab), and say:
+**Try it in five minutes.** [Download HQ-vault-kit.zip](https://github.com/cwmorley/reality-os/raw/main/kit/HQ-vault-kit.zip), unzip it into a new folder and open **HQ/Handoff.html** in a browser. Try the three requests with a fictional printer quote. Change what’s available when you return, then make a checkpoint of your own. The page works offline with prepared answers. No account or installation needed.
+
+**Already using Reality OS?** Follow the [update guide](./PERSONAL.md#updating-a-folder-you-already-use) on a copy. Keep your current vault and personal settings.
+
+**Set up HQ with one assistant (about 30 minutes).** Put the new HQ folder in your chosen sync location. Open it in the ChatGPT desktop app (Codex) or the Claude desktop app (Code tab). Say
 
 ```
 read SETUP.md and build my vault
 ```
 
-No installer, no Git, no Obsidian, and you don't need to understand how it works. It's designed for Windows or Mac and either app; so far it has been tried once, in ChatGPT. See the **[HQ guide](./kit/README.md)**. Setting it up for someone else? Read **[this first](./kit/FOR-SOMEONE-ELSE.md)**.
+HQ can file routine updates with your permission. Your assistant and sync provider control their own data handling. See the **[HQ guide](./kit/README.md)**. Setting it up for someone else? Read **[this first](./kit/FOR-SOMEONE-ELSE.md)**.
 
 **Want Git history and both AIs on one vault? Use the advanced starter (Windows, about 75 minutes).** Open PowerShell and paste:
 
@@ -38,9 +50,7 @@ See [Already have a vault?](./starter/README.md#already-have-a-vault-alpha) in t
 
 ## The protocol behind it
 
-The rest of this page is for people interested in the architecture: how several independent AI systems can work over one shared set of notes safely.
-
-**A filesystem-native governance protocol for multiple independent AI systems operating on shared durable knowledge—with no framework, database, or shared runtime.**
+The rest of this page explains how several independent AI systems can work over one shared set of notes safely.
 
 Reality OS began as a personal operating system built in Markdown inside Obsidian. This repository documents the coordination architecture that emerged from that deployment: how independent AI products can coordinate around one shared file store while keeping context bounded, writes governed, inference labeled, and reconciliation durable.
 
@@ -70,7 +80,7 @@ The transferable result is not merely a set of Markdown schemas. It is a practic
 
 The scenarios below are genericized from recurring patterns in the reference deployment. They illustrate how the protocol is used; they are not additional validation results.
 
-This is also the part that matters most day to day, not just architecturally. Real life doesn't pause for a clean handoff—you're mid-thread in one chat when something else pulls you away, and by the time you're back there are four other conversations that happened in between. Without a mechanism for this, an open question either gets silently dropped or you're the one stuck scrolling back through a pile of chat histories trying to reconstruct what was still unresolved. The canonical queue is what remembers instead of you: pick any session back up and the open loop is sitting there, sorted by whether it's actionable now, waiting on something external, or blocked on something else—not buried in a transcript you'd have to go dig for. That's the actual point of calling this an operating system rather than a chat log.
+**Keep unfinished work visible.** A project log might say that a printer’s estimate assumes delivery is included. An hour later the printer corrects that assumption. A returning assistant can flag the estimate for review while leaving the approved print deadline alone. If nobody recorded the correction and it is outside the current chat, the assistant has no basis to report it. [See the worked handoff](./PERSONAL.md#one-morning-two-conversations).
 
 **Let several AI systems contribute without giving them identical authority.** One AI may audit a project, another may propose an answer, and a third may maintain canonical state. Each contributes through its assigned role and owned files. Agreement among the AIs does not make a proposal true, and no contributor gains canonical authority merely by sounding confident. The protocol preserves useful parallel contribution while keeping the human-visible decision boundary intact.
 

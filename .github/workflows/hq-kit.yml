@@ -11,6 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check offline pages and shared handoff rules
+        run: |
+          node kit/tests/handoff.cjs
+          node kit/tests/note-finder.cjs
       - name: Unzip the kit and compare it with kit/HQ
         run: |
           tmp="$(mktemp -d)"

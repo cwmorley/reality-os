@@ -6,14 +6,16 @@ A starter vault for one person on Windows: a folder of plain Markdown notes that
 
 What it's designed to do (these are what it's being tested on; see rows S1 to S7, and A1 and A2 for adopting, in [VALIDATION.md](../VALIDATION.md)):
 
-- Both apps start every session from the same files about your work, projects and rules.
+- Both apps use the same startup notes when your privacy and review settings allow it.
 - Neither app changes your notes without showing you the change first, apart from four small logging edits listed in rule 2.
-- When you correct one of them, the correction can become a rule, in your wording, that both apps follow from then on.
+- When you specify a preference for future work, you can approve a rule in your own wording for both apps.
 - Drafts you'll send as yourself come out in your voice, learned from your own writing.
 
 This is a starting point, not the full Reality OS protocol in the rest of this repository. It keeps four habits from it (read before writing, show before changing, label what's known, keep a trail) and leaves the multi-agent machinery out.
 
 ## Try the personal workflows
+
+Start with **Log it for [project]**. Review the entry before it goes in the project Log. **Catch me up** and **What does this change?** are read-only. [Try a handoff offline](../kit/README.md#try-it-in-five-minutes) before installing.
 
 Use **pin**, **look up**, **show sources** and **review changes** in either app. Say **notes off** to pause vault access or **off the record** to pause capture. The assistant must follow these instructions for them to work. Your app's own history and any backup operate separately. See the [comparison and update guide](../PERSONAL.md) for examples and the optional offline Note Finder.
 
@@ -76,7 +78,13 @@ If it describes your work correctly, both apps are reading the same memory. Chat
 
 ### 5. Do one real task
 
-Ask either app for one thing you actually need today. If it gets something wrong, say what you wanted instead and "log this as a correction." That's how the vault learns your rules.
+Ask either app for one thing you actually need today. When you reach a stopping point, try **Log it for [project]**. Check the proposed entry in the project's Log. Here's a fictional example.
+
+> May 8, 10:15 · The signed May 6 schedule approves Monday. In the 09:40 call the printer offered Thursday. Ask when the offer expires.
+
+Approving that entry saves the work so far. Monday still stands.
+
+If the app gets a fact wrong, correct it in context. If you want a preference to apply in future sessions, ask to log it as a correction. You choose the wording of any standing rule.
 
 ## Starting a session
 
@@ -92,9 +100,11 @@ The **Start my day** prompt also tells the app to read `AGENTS.md`, so a session
 The prompts are in `Prompts.md` in your vault. These do most of the work:
 
 - **Start my day:** the AI reads your open loops and yesterday's notes and tells you the one thing to do first.
+- **Catch me up** asks what changed since the last agreed checkpoint, where the record stops and what to do next. It stays in chat.
+- **What does this change?** checks which work depended on a claim you've just corrected. Review the evidence in chat before deciding what to update.
 - **Wrap up:** the AI logs what changed, carries unfinished work into `Open Loops.md`, and commits.
 - **Learn my voice:** do this the first time you want something drafted as you. You paste 3 to 5 things you wrote yourself, and both apps then draft in your voice from `Voice.md`. When you rewrite one of their drafts, they offer to update it.
-- **Second opinion:** one app reviews what the other did.
+- **Second opinion** lets one app critique the other's work. For an independent opinion, the prompts explain how to start without sharing the earlier conclusion.
 - **Weekly review:** once a week.
 
 ## Back it up to the cloud (do this in your first week)

@@ -20,6 +20,10 @@ Name two things the AI did this week that you'd otherwise have done by hand, or 
 
 Go through [[Open Loops]]: done, still open, or drop?
 
+## Projects
+
+Which draft or next step still relies on an assumption that changed? Did new evidence make a previously rejected option worth testing again?
+
 ## Corrections and rules
 
 Go through `_system/Corrections.md`: approve, reword or let expire each proposed candidate. Keep, reword or retire each Standing Rule in AGENTS.md.

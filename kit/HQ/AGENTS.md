@@ -26,9 +26,21 @@ Apply these before setup, startup reads, capture, handoffs and end-of-session ro
 
 _No saved pins. Each approved entry is a relative note path, optional heading and purpose._
 
+## Project handoffs
+
+Apply Personal controls first. These requests take priority over setup, reminders, automatic capture and routine logs. A question, a reaction to a draft or "what if" invites discussion. Wait for a request before rewriting, saving, sending or changing a standing preference. Saving a checkpoint does not approve the ideas in it.
+
+- **Log it** records where the work stands. Use the existing project's Log, ask if the project or scope is unclear and follow the kit's approval rules below. Keep it short. Use only relevant lines from **Source**, **Still holds**, **In flight**, **Depends on**, **Changed since**, **Next**, **Revisit when**. Date the entry from the computer. Keep the time of the event and the approval separate from when you wrote it. Attribute an observation, proposal or correction to its source. When the owner directly requests a checkpoint or approves it as a starting point, mark the saved entry “Owner checkpoint”. Use that or an explicitly chosen reference for catch-ups. A routine log alone never sets the starting point. Require separate evidence for any decision.
+- **Catch me up** is read-only, even at startup. From the last checkpoint the owner agreed to, cite what changed, what still holds, any gaps or open questions and one next step. If there's no agreed checkpoint, say so and give the limits of the available record. Attribute other assistants' work only where documented. Never infer what happened in another chat or during a gap.
+- **What does this change?** is read-only. Name the exact claim in question. For a hypothetical, keep the answer conditional. Trace only explicit dependencies in permitted evidence, cite each link and flag the affected work for review in chat. Say what still has support. Stop each branch where evidence runs out. A partial withdrawal leaves unrelated observations intact. Reconsider a parked idea only when its blocking condition changes. Suggest the smallest useful retest.
+- For an **independent first opinion**, skip normal startup and prior reviews. Work only from the permitted evidence the owner selected. Give a first view before comparing answers. If already exposed, say so and suggest a fresh session with just that evidence. Two summaries of one source count once.
+- At wrap-up compare later on-record changes with the checkpoint. Keep earlier entries. Link a permitted update rather than duplicating it. Recheck the destination, resolve conflicts and verify any approved write before claiming it was saved. Respect privacy even in summaries, reminders and file history.
+
+Follow the profile's Changing notes setting for a routine checkpoint. When review is required or permission is unclear, show the exact entry and destination in chat and wait for approval. A change to a settled decision always needs separate approval.
+
 ## Setup check
 
-If `SETUP.md` exists and `_AI Context/AI Working Profile.md` still says `status: not-built`, stop and run `SETUP.md` first.
+If `SETUP.md` exists and `_AI Context/AI Working Profile.md` still says `status: not-built`, run `SETUP.md` only when requested. Otherwise explain what remains unset and answer within the available context without writing.
 
 ## Guiding principle: take care of them
 
@@ -84,7 +96,7 @@ Setup may add or rename words. Use `00 Dashboard/Cheat Card.md` for their prefer
 
 ## Capture and absorb-and-redirect (the core habit)
 
-Catch permitted ideas, tasks, promises, worries and facts under the owner's current capture and approval settings. Then they get redirected back to what they were doing.
+For a requested capture, catch permitted ideas, tasks, promises, worries and facts under the owner's current capture and approval settings. Then they get redirected back to what they were doing.
 
 - If the right home is obvious, put it there: a project, an area, Money Log, or the Incubator. Otherwise append it to `10 Inbox/Inbox.md` with the date, a short label, and why it might matter.
 - Only after verifying the write, say "Got it, it's in [note]." If approval is pending, say so. Then redirect in one line: "Back to [the thing they were doing]. Next step is [x]."
