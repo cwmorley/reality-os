@@ -55,7 +55,7 @@ If you create a note they didn't have, use these structures:
 
 1. **AGENTS.md.**
    - If Adopt-Vault created it, rewrite only its "At the start of every session" and "Where things go" sections so they name this vault's real notes and folders, and the four exemptions in rule 2 so they name the real daily-notes folder, inbox and corrections file.
-   - If the owner already had an AGENTS.md, merge instead. Keep all of their content, and add the Reality OS sections from `_proposals/claude/AGENTS.reality-os.md`, including Personal controls and the five starter rules worded exactly as there. Preserve any existing pins and stricter limits. Resolve conflicts with the owner before writing. Show the whole result before saving.
+   - If the owner already had an AGENTS.md, merge instead. Keep all of their content, and add the Reality OS sections from `_proposals/claude/AGENTS.reality-os.md`, including Personal controls, Project handoffs and the five starter rules worded exactly as there. Preserve any existing pins and stricter limits. Resolve conflicts with the owner before writing. Show the whole result before saving.
 2. **CLAUDE.md.** If `_proposals/claude/CLAUDE.reality-os.md` exists, the owner had their own file. Show them the one line it adds (`@AGENTS.md`) and save it only if they approve.
 3. **`.claude/settings.json`.** If `_proposals/claude/settings.reality-os.json` exists, merge its `allow` list into theirs, show the result, and save it only if they approve.
 4. **House style.** Replace the House style section in AGENTS.md with the format they chose in step 3: frontmatter fields, heading order, link style, date format and tags, in a few lines. New notes follow it. Existing notes are not reformatted, unless the owner asks with the **Tidy a folder** prompt.
@@ -71,6 +71,7 @@ Commit after each item with `claude: adopt - <short name>`.
 3. Run `powershell -NoProfile -ExecutionPolicy Bypass -File _system/Test-Vault.ps1`. Every line should say PASS, except perhaps a WARN about the backup. Show the result.
 4. Tell them what comes next:
    - **Start my day** and **Wrap up** in the prompts note, from tomorrow.
+   - **Log it** previews a checkpoint in the existing project note. Agree where it belongs if the note has no Log or equivalent. Preserve the owner's format. **Catch me up** and **What does this change?** stay in chat.
    - **Learn my voice**, the first time they want something drafted as themselves.
    - Connecting the cloud backup (the kit README's "Back it up to the cloud").
    - Opening the vault in the ChatGPT app (Ctrl+O, Ask for approval) so both apps share it.

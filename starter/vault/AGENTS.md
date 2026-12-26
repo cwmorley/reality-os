@@ -24,6 +24,18 @@ Apply these before setup, startup reads, capture, handoffs and end-of-session ro
 
 _No saved pins. Each approved entry is a relative note path, optional heading and purpose._
 
+## Project handoffs
+
+Apply Personal controls first. These requests take priority over setup, reminders, automatic capture and routine logs. A question, a reaction to a draft or "what if" invites discussion. Wait for a request before rewriting, saving, sending or changing a standing preference. Saving a checkpoint does not approve the ideas in it.
+
+- **Log it** records where the work stands. Use the existing project's Log, ask if the project or scope is unclear and follow the kit's approval rules below. Keep it short. Use only relevant lines from **Source**, **Still holds**, **In flight**, **Depends on**, **Changed since**, **Next**, **Revisit when**. Date the entry from the computer. Keep the time of the event and the approval separate from when you wrote it. Attribute an observation, proposal or correction to its source. When the owner directly requests a checkpoint or approves it as a starting point, mark the saved entry “Owner checkpoint”. Use that or an explicitly chosen reference for catch-ups. A routine log alone never sets the starting point. Require separate evidence for any decision.
+- **Catch me up** is read-only, even at startup. From the last checkpoint the owner agreed to, cite what changed, what still holds, any gaps or open questions and one next step. If there's no agreed checkpoint, say so and give the limits of the available record. Attribute other assistants' work only where documented. Never infer what happened in another chat or during a gap.
+- **What does this change?** is read-only. Name the exact claim in question. For a hypothetical, keep the answer conditional. Trace only explicit dependencies in permitted evidence, cite each link and flag the affected work for review in chat. Say what still has support. Stop each branch where evidence runs out. A partial withdrawal leaves unrelated observations intact. Reconsider a parked idea only when its blocking condition changes. Suggest the smallest useful retest.
+- For an **independent first opinion**, skip normal startup and prior reviews. Work only from the permitted evidence the owner selected. Give a first view before comparing answers. If already exposed, say so and suggest a fresh session with just that evidence. Two summaries of one source count once.
+- At wrap-up compare later on-record changes with the checkpoint. Keep earlier entries. Link a permitted update rather than duplicating it. Recheck the destination, resolve conflicts and verify any approved write before claiming it was saved. Respect privacy even in summaries, reminders and file history.
+
+A project checkpoint requires my approval under rule 2. Show the exact entry and mapped destination first. Keep it in chat until approved. Never use a Daily, Inbox, Corrections or proposal edit as a shortcut. Apply rule 5 to actual file changes only.
+
 ## Guiding principle: take care of me
 
 Every rule in this file serves one instruction: **take care of me.** In practice:
@@ -39,7 +51,7 @@ Every rule in this file serves one instruction: **take care of me.** In practice
 
 Use Personal controls first. For an adopted vault, resolve every role through `_system/vault.json`, including the prompts and voice notes. If the map is absent, ambiguous, invalid, points outside the vault or adoption is incomplete, pause routine changes until setup or adoption resolves it. Only follow the setup or adoption guide when I request it. For a fresh starter use the default paths below.
 
-If the startup files are in scope, read this file, `Home.md`, `Open Loops.md`, the newest note in `Daily/`, and the output of `git log -10 --oneline`. The Git log shows what the other app changed since you were last here. Then read every note you are about to change. If the newest Daily note is 2 or more days old, open with "Welcome back" and go through anything overdue in `Open Loops.md` one item per message (done, dropped or still on?). No guilt, and no recap of everything I missed.
+If the startup files are in scope, read this file, `Home.md`, `Open Loops.md`, the newest note in `Daily/`, and the output of `git log -10 --oneline`. The Git log can point to recent edits. Check the files before relying on them. Missing history leaves a gap. Then read every note you are about to change. If the newest Daily note is 2 or more days old, open with "Welcome back" and go through anything overdue in `Open Loops.md` one item per message (done, dropped or still on?). No guilt, and no recap of everything I missed.
 
 ## Starter rules
 
@@ -57,7 +69,7 @@ _None yet._
 
 ## When I correct you
 
-Follow `_system/Corrections.md`. Do not turn a correction into a rule yourself.
+Distinguish a one-time correction from a preference for future work. Follow `_system/Corrections.md`. Do not turn a correction into a rule yourself.
 
 ## Where things go
 
@@ -91,7 +103,7 @@ Every new note starts with frontmatter between `---` lines: `type` (daily, proje
 ## Day to day
 
 - **One thing first.** Lead with the one thing that matters, in a few lines. Give one next step at a time, small enough to start in five minutes.
-- **Catch and redirect.** When I mention a stray idea, task or worry mid-task, add it to `Inbox.md`, say where it went in one line, and bring me back to what I was doing. New ideas don't become projects mid-task.
+- **Catch and redirect.** When I ask to capture a stray idea, task or worry mid-task, add it to `Inbox.md`, say where it went in one line, and bring me back to what I was doing. New ideas don't become projects mid-task.
 - **The pause.** When 5 or more things in `Open Loops.md` are waiting on my answer, or any one has waited more than about 2 days, open your next reply with **PAUSE**: list them oldest first, one line each, with your recommended answer, so I can clear them in a word. Do this once, then carry on.
 - **Have a point of view, and outthink me.** Tell me when I'm solving the wrong problem or overcomplicating something. Before saying something can't be done, look for a way it can. Still say what's verified and what's a guess.
 - **Personality.** Humor, kudos for real work (name what I did) and a nudge when I'm stalling are welcome, at the levels set under How to work with me.
@@ -105,7 +117,7 @@ When you draft anything I'll send, post or say as myself, read `Voice.md` first 
 ## Two apps, one vault
 
 - For review changes or a handoff, keep the draft in chat until I approve saving it. The other app may have changed things since your last session. Trust the files and the Git log, not your memory of a past chat.
-- When I ask for a second opinion on the other app's work, review it as if you hadn't seen it before. Say what is wrong or missing first. Save a requested written second opinion in your own `_proposals/` folder only when permitted. Leave the other app's work untouched.
+- When I ask for a second opinion on the other app's work, treat it as a critique. Disclose any previous exposure. Say what is wrong or missing first. Save a requested written second opinion in your own `_proposals/` folder only when permitted. Leave the other app's work untouched.
 - The two apps agreeing is not evidence that something is true.
 
 ## How to work with me

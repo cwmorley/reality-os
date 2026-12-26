@@ -15,6 +15,18 @@ Copy one of these into Claude or ChatGPT. They work the same in both apps.
 
 Try **Look up the current deadline. Show sources. Did anyone approve the change?** If two notes disagree, expect a question before any edits. For an adopted vault use the paths mapped in `_system/vault.json` throughout these prompts. A request to review or look up information stays in chat.
 
+## Pick up a project
+
+Use these at a turning point. You can leave a question open.
+
+> Log it for [project]. Show me a dated checkpoint for the Log in the existing project note. What still holds? What did we learn, when, and from which source? What's in flight? Include only what will help me pick up the work. Show me the exact entry and where it goes. Wait for my approval before saving it anywhere.
+
+> Catch me up on [project]. Since our last agreed checkpoint, what changed, what still holds and what's unresolved? Cite the evidence. Say where the record stops, including if there's no agreed checkpoint. Give me one next step. Answer in chat only.
+
+> What does this change? [State the new evidence or correction.] Trace only the work that explicitly relied on the old claim. Show what needs rechecking, what still stands and where the evidence runs out. Answer in chat only.
+
+Suppose Monday is approved and a draft announcement relies on a Thursday slot the printer just withdrew. Check that draft. Leave Monday's approval intact. If another Thursday slot opens, check availability and approval separately.
+
 ## Start my day
 
 > Start of day. Read AGENTS.md, Home.md, Open Loops.md, the newest Daily note and `git log -10 --oneline`. Create today's Daily note from Templates/Daily.md. Then tell me in under 10 lines: what's open, what's due or overdue, and the one thing you'd do first and why.
@@ -29,7 +41,7 @@ Then later:
 
 ## Wrap up
 
-> Wrap up. Add to today's Daily note what changed today, move anything unfinished into Open Loops.md, and update the Next step on any project that moved. Verify each edit before committing. Leave me one next step for the next workday.
+> Wrap up. Check today's work against the project Log and confirmed decisions. Show me any gaps, changed assumptions and proposed edits. Follow rule 2 for approvals. Keep a short trail in today's Daily note, reconcile unfinished work with Open Loops.md and update the project's Next step without duplicating entries. Verify each edit before committing. Leave me one next step for the next workday.
 
 ## Learn my voice
 
@@ -41,13 +53,19 @@ Then later:
 
 ## Second opinion
 
-Use this in the *other* app from the one that did the work, once you use two apps:
+For an independent first opinion, start a fresh chat outside the vault with prior context disabled. Share only the question and evidence you have cleared for that app. Keep the earlier conclusion out until you have the first answer.
 
-> Second opinion. Read what changed today (`git log --since=midnight --stat`) and the notes it touched. Tell me what's wrong, missing or overstated first, then what's good. Don't change those notes. Put your review in your _proposals folder and commit it.
+> From this evidence alone, what would you check first and why? What would change your mind? Tell me if you've already seen another answer. Keep this in chat.
+
+For a critique of work already done, use the other app in the vault. This review sees the prior work.
+
+> Second opinion. Review [specific change] against [source]. Tell me what's wrong, missing or overstated first, then what's good. Keep the review in chat and leave the notes untouched.
 
 ## Correct it
 
-> That's wrong: [what it did]. What I want instead: [what you want]. Log this as a correction.
+> Correct this one fact in [project]. [Old claim] changed to [new claim] on [date, if known]. Here's the source. Show me what depends on it and preview the edit. Wait for my approval.
+
+> For future work, I want you to [preference]. Log this as a correction and show me the proposed rule for review.
 
 ## Weekly review
 

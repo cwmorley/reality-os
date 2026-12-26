@@ -5,13 +5,16 @@
 | Say | What happens |
 |---|---|
 | **launch** | One energy question, then one step. |
+| [**Log it**](../_AI%20Context/Workflows.md#log-it) | Leave a dated checkpoint in the project's Log if permitted. Decisions still need your approval. |
+| [**Catch me up**](../_AI%20Context/Workflows.md#catch-me-up) | See what's changed, what's missing and one next step. Read-only. |
+| [**What does this change?**](../_AI%20Context/Workflows.md#what-does-this-change) | See what depends on the changed detail and where the evidence runs out. Read-only. |
 | **dump** + whatever | Sort what you want to keep, using your edit settings. |
 | **absorb** + phone export | Review new phone captures before filing. |
 | **stuck** + what | A tiny first step and a 15-minute timer. |
 | **with me** | Body-double mode while you work. |
 | **money** + what, amount | Logs it and updates your totals (if you track money). |
 | **park** + idea | Saved for later without derailing today. |
-| **decide** + what | Records a decision so you don't re-argue it with yourself. |
+| **decide** + what | Review the exact choice and what it replaces before approving it. |
 | **insight** + what | Saves a lesson. |
 | **status** | Shows what's due and what you're waiting on. |
 | **shutdown** + what happened | Check the work and get the next workday's first step. |

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handoff · Reality OS</title>
+<style>
+:root{--paper:#f6f4ec;--ink:#152f2f;--sub:#4b625d;--line:#ced5ca;--green:#006654;--orange:#ab3e16;--mono:ui-monospace,Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+main,header,footer{width:min(1080px,92%);margin:auto}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:740;letter-spacing:-.6px}
+.brand span{color:var(--sub);font-weight:400}
+.mark{height:21px;width:21px;border:6px double currentColor;border-radius:100% 0 100% 100%;transform:rotate(-8deg)}
+small,.kicker,time,.tag{font:600 12px/1.45 var(--mono);text-transform:uppercase;letter-spacing:1.2px}
+.kicker{color:var(--green)}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font:normal clamp(39px,5.1vw,67px)/1.06 Georgia,serif;letter-spacing:-.044em;margin:11px 0 14px;text-wrap:balance}
+h2{font:normal 29px/1.16 Georgia,serif;letter-spacing:-.02em}
+.intro{margin:clamp(28px,4vw,54px) 0 30px}
+.intro p{max-width:67ch;color:var(--sub);font-size:17px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{background:transparent;font-weight:620;border:1px solid #9baea7;border-radius:7px;padding:10px 16px;min-height:44px}
+button:hover{background:#e1e9df}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #c4561b;outline-offset:3px}
+.solid,button[aria-pressed=true]{border-color:var(--ink);color:white;background:var(--ink)}
+.solid:hover,button[aria-pressed=true]:hover{background:#255452}
+.grid{display:grid;grid-template-columns:4fr 5fr;gap:clamp(24px,4vw,52px);align-items:start}
+.record{padding:12px 0}
+.record .bar{margin-bottom:22px}
+.tag{color:var(--orange)}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:58px auto;gap:18px;position:relative;line-height:1.4;padding-bottom:23px}
+li:last-child{padding-bottom:0}
+li:before{content:'';position:absolute;top:12px;bottom:-12px;left:56px;border-left:1px solid #8baba0}
+li:last-child:before{display:none}
+li:after{content:'';position:absolute;left:51px;top:6px;width:9px;height:9px;background:var(--paper);border:1.5px solid var(--green);border-radius:50%}
+li:first-child:after{background:var(--green)}
+li:last-child:after{border-radius:0;border-color:var(--orange);transform:rotate(45deg)}
+li p{margin-top:4px;color:var(--sub);font-size:15px}
+time{color:var(--sub);letter-spacing:0;margin-top:3px}
+select,input,textarea{background:#fffef9;border:1px solid #95a79f;border-radius:6px;padding:10px 12px;width:100%;min-width:0;min-height:44px}
+label{font-weight:650;font-size:15px}
+label span{display:block;font-weight:400;color:var(--sub);font-size:14px}
+select{margin-top:6px;font-size:16px;font-weight:500}
+.card{border-radius:14px;background:#fffef9;border:1px solid var(--line);padding:clamp(16px,2.6vw,30px);box-shadow:0 6px 18px #12393408}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
+.steps button{flex:auto;padding:9px 10px;font-size:15px}
+.card h2{margin:9px 0 19px;font-size:clamp(26px,2.5vw,34px);text-wrap:balance}
+dl div{padding:11px 0;border-top:1px solid #e2e7dc}
+dt{color:var(--green);font-weight:700;font-size:14px}
+.next{border-left:3px solid var(--green);background:#e6f1e9;margin-top:10px;padding:12px 16px}
+.next b{display:block;color:var(--green);font-size:14px}
+.under{color:var(--sub);font-size:14px;margin:16px 0 0}
+.editor{grid-template-columns:1fr 1fr}
+.fields,.fields label{display:grid;gap:5px;min-width:0}
+.fields{gap:16px}
+textarea{resize:vertical;line-height:1.5}
+#result{font:14px/1.6 var(--mono);margin:16px 0 10px;background:#f8f8f1}
+#review{position:sticky;top:18px}
+#review h2{margin-bottom:12px}
+#review p{color:var(--sub)}
+#notice{margin-top:10px;font-size:14px;min-height:1.5em}
+button:disabled{opacity:.55;cursor:default}
+footer{border-top:1px solid var(--line);margin:32px auto 0;padding:18px 0 28px;color:var(--sub);font-size:14px}
+a{color:var(--green);text-underline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.record{padding:0}.intro p{font-size:16px}#review{position:static}main,header,footer{max-width:620px}li{padding-bottom:15px}}
+@media(max-width:520px){header{padding:15px 0}.brand{font-size:17px}.brand span{display:none}header button{font-size:14px;padding:7px 10px}.steps button{font-size:14px}.steps{gap:5px}.card{border-radius:10px}.bar{gap:8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><i class="mark" aria-hidden="true"></i>Reality OS <span>/ Handoff</span></div>
+  <button id="switch" class="solid" type="button">Make your own</button>
+</header>
+<main>
+<noscript>This offline exercise needs JavaScript. Open START-HERE.md for the text guide.</noscript>
+<section id="demo" aria-labelledby="headline">
+  <div class="intro">
+    <div class="kicker">Fictional project · Print run</div>
+    <h1 id="headline" tabindex="-1">Where did we leave off?</h1>
+    <p>You stopped for a call at 10:00. At 11:00 you’re back. Try each request, then change what’s available on return.</p>
+  </div>
+  <div class="grid">
+    <div class="record">
+      <div class="bar"><h2>The project log</h2><small class="tag">Friday, Sep 4</small></div>
+      <ol>
+        <li><time>09:00</time><div><b>Monday is approved.</b><p>Decisions.md · You check the deadline for print files, approved on Wednesday.</p></div></li>
+        <li><time>09:40</time><div><b>“Could we do Thursday?”</b><p>Plan.md · You float a later date. No one approves the change.</p></div></li>
+        <li><time>10:00</time><div><b>You agree on a checkpoint.</b><p>Estimate.md · The draft total assumes the printer covers delivery. You still need to check.</p></div></li>
+        <li><time>11:00</time><div>
+          <label for="evidence">What’s available on return?</label>
+          <select id="evidence">
+            <option value="correction">Printing only · Delivery extra</option>
+            <option value="confirmed">Quote · Delivery included</option>
+            <option value="missing">Only the 10:00 checkpoint</option>
+          </select>
+        </div></li>
+      </ol>
+    </div>
+    <div>
+      <div class="card">
+        <div class="steps" role="group" aria-label="Try a request">
+          <button data-stage="log" aria-pressed="true">Log it</button>
+          <button data-stage="catch" aria-pressed="false">Catch me up</button>
+          <button data-stage="impact" aria-pressed="false">What does this change?</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <div class="kicker" id="mode"></div>
+          <h2 id="title"></h2>
+          <dl id="lines"></dl>
+          <div class="next"><b>Next</b><span id="next"></span></div>
+        </div>
+      </div>
+      <p class="under" id="hint"></p>
+    </div>
+  </div>
+</section>
+<section id="own" hidden aria-labelledby="ownTitle">
+  <div class="intro">
+    <div class="kicker">Your project · Local draft</div>
+    <h1 id="ownTitle" tabindex="-1">Leave yourself a way back.</h1>
+    <p>One useful sentence can be enough. Skip any field you don’t need. Keep private and off-the-record material out. The page sends and saves nothing.</p>
+  </div>
+  <div class="grid editor">
+    <div class="fields" id="fields">
+      <label>Recorded at <span>Local time. Date the evidence separately.</span><input type="datetime-local" id="stamp" autocomplete="off" required></label>
+    </div>
+    <div class="card" id="review">
+      <div class="kicker">Preview · Markdown</div>
+      <h2>Check before you copy.</h2>
+      <p>Verify the source, date and who can see it. Copy the reviewed entry into the existing project Log only if allowed. To resume here next time, label the saved entry “Owner checkpoint”. Decisions keep their own approvals.</p>
+      <textarea id="result" aria-label="Checkpoint preview" rows="11" readonly spellcheck="false" autocomplete="off" placeholder="Your checkpoint will appear here."></textarea>
+      <div class="bar">
+        <button class="solid" id="pick" disabled>Select text</button>
+        <button id="clear">Clear draft</button>
+      </div>
+      <div id="notice" role="status"></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>Reality OS 0.3 · Works offline · No model calls</span><a href="Note-Finder.html" target="_blank" rel="noopener noreferrer">Open Note Finder</a></footer>
+<script id="logic">
+const labels = {
+  source: 'Source', holds: 'Still holds', flight: 'In flight', depends: 'Depends on',
+  changed: 'Changed since', next: 'Next', revisit: 'Revisit when'
+};
+
+function viewFor(stage, evidence) {
+  const approved = ['Still holds', 'Monday is the approved deadline (Decisions.md).'];
+  const proposal = ['In flight', 'Thursday is a proposal only (Plan.md).'];
+  const assumption = ['Depends on', 'The draft total assumes delivery is included (Estimate.md).'];
+  const verify = 'Check the printer’s quote for delivery terms.';
+  if (stage === 'log') return {
+    title: 'The estimate rests on an assumption.',
+    lines: [approved, proposal, assumption], next: verify
+  };
+  const impact = stage === 'impact';
+  if (evidence === 'missing') return {
+    title: 'The record stops at 10:00.',
+    lines: [
+      ['At the checkpoint', 'Monday was recorded as approved. Thursday was a proposal.'],
+      ['Assumption', 'The draft total counted on delivery being included.'],
+      ['Gap', 'Original notes and later messages are unavailable. Delivery is unverified.']
+    ],
+    next: 'Reopen the original quote to check delivery terms.'
+  };
+  const corrected = evidence === 'correction';
+  const change = ['Changed since 10:00', corrected ?
+    'The 10:24 quote covers printing only. Delivery costs extra.' :
+    'The 10:24 quote confirms delivery is included.'];
+  const effect = corrected ?
+    ['Recheck the estimate', 'Estimate.md left out delivery. Any total based on it needs a new price.'] :
+    ['Delivery confirmed', 'The quote supports the delivery assumption in Estimate.md. Other costs were not checked.'];
+  if (impact) return {
+    title: corrected ? 'Reprice the estimate. Keep Monday.' : 'The delivery assumption holds.',
+    lines: [effect, change, approved, proposal],
+    next: corrected ? 'Get a delivery price before sharing the total.' : 'Check with the printer that Monday still works.'
+  };
+  return {
+    title: corrected ? 'Delivery is extra. The date stands.' : 'Delivery is covered. The date stands.',
+    lines: [change, approved, proposal],
+    next: corrected ? 'Check the delivery line in the draft estimate.' : 'Check with the printer that Monday still works.'
+  };
+}
+
+function formatCheckpoint(stamp, fields) {
+  if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(stamp)) return '';
+  const lines = [];
+  for (const [key, label] of Object.entries(labels)) {
+    const text = (fields[key] || '').replace(/\s+/g, ' ').trim();
+    if (!text) continue;
+    // Keep pasted markup within one ordinary list item when copied to a note.
+    const plain = text.replace(/[\\`*_{}\[\]<>!|~&$]/g, '\\$&');
+    lines.push('- ' + label + ': ' + plain);
+  }
+  return lines.length ? ['### ' + stamp.replace('T', ' ') + ' · Checkpoint', ...lines].join('\n') : '';
+}
+</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const steps = document.querySelectorAll('[data-stage]');
+let stage = 'log';
+function renderExample() {
+  const answer = viewFor(stage, el('evidence').value);
+  for (const button of steps) button.setAttribute('aria-pressed', String(button.dataset.stage === stage));
+  el('mode').textContent = stage === 'log' ? '10:00 · Checkpoint' : '11:00 · Read-only';
+  el('title').textContent = answer.title;
+  el('lines').replaceChildren();
+  for (const [label, text] of answer.lines) {
+    const row = document.createElement('div');
+    const term = document.createElement('dt');
+    const detail = document.createElement('dd');
+    term.textContent = label;
+    detail.textContent = text;
+    row.append(term, detail);
+    el('lines').append(row);
+  }
+  el('next').textContent = answer.next;
+  el('hint').textContent = stage === 'log' ?
+    'The checkpoint stays as it was at 10:00. Choose “Catch me up” to see what happened later.' :
+    'Change the available evidence to compare outcomes. This example uses prepared answers.';
+}
+for (const button of steps) button.addEventListener('click', () => { stage = button.dataset.stage; renderExample(); });
+el('evidence').addEventListener('change', renderExample);
+renderExample();
+
+const prompts = {
+  source: 'Where did you learn it, and when?',
+  holds: 'What still applies? Who approved it?',
+  flight: 'What are you testing or wondering about?',
+  depends: 'Which piece of work relies on which assumption?',
+  changed: 'What changed, and what needs another look?',
+  next: 'What’s one step you could take next?',
+  revisit: 'What would make an old idea worth another try?'
+};
+const inputs = {};
+for (const [key, label] of Object.entries(labels)) {
+  const container = document.createElement('label');
+  const prompt = document.createElement('span');
+  prompt.textContent = prompts[key];
+  const input = document.createElement('textarea');
+  input.id = 'entry-' + key;
+  input.rows = 2;
+  input.autocomplete = 'off';
+  input.spellcheck = false;
+  container.append(label, prompt, input);
+  inputs[key] = input;
+  el('fields').append(container);
+}
+
+function preview() {
+  const values = {};
+  for (const key in inputs) values[key] = inputs[key].value;
+  const stamp = el('stamp');
+  el('result').value = stamp.validity.valid ? formatCheckpoint(stamp.value, values) : '';
+  el('pick').disabled = !el('result').value;
+  el('notice').textContent = stamp.validity.valid ? '' : 'Enter the recording date and time.';
+}
+function localTime() {
+  const now = new Date();
+  return new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+}
+function clearDraft() {
+  for (const input of Object.values(inputs)) input.value = '';
+  el('stamp').value = localTime();
+  preview();
+}
+el('switch').addEventListener('click', () => {
+  const own = el('own').hidden;
+  el('demo').hidden = own;
+  el('own').hidden = !own;
+  el('switch').textContent = own ? 'View example' : 'Make your own';
+  if (own && !Object.values(inputs).some(input => input.value)) el('stamp').value = localTime();
+  preview();
+  el(own ? 'ownTitle' : 'headline').focus();
+});
+el('fields').addEventListener('input', preview);
+el('pick').addEventListener('click', () => {
+  el('result').focus();
+  el('result').select();
+  el('notice').textContent = 'Selected. Use your device’s Copy command.';
+});
+el('clear').addEventListener('click', () => {
+  clearDraft();
+  inputs.source.focus();
+  el('notice').textContent = 'Draft cleared.';
+});
+window.addEventListener('pagehide', clearDraft);
+clearDraft();
+</script>
+</body>
+</html>

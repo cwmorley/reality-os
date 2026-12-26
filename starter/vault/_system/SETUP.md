@@ -56,7 +56,7 @@ How to handle answers:
 
 ## 4. Offer one correction
 
-Offer, don't insist: "Want to see how corrections work? Pick any line I wrote today that you'd word differently, or tell me to make one shorter or plainer." If they take it, follow `_system/Corrections.md`. If not, tell them they can do it any time with the **Correct it** prompt in `Prompts.md`.
+Offer once. "Would you like to correct a detail from today or suggest a preference for future work?" Follow `_system/Corrections.md` to keep a one-time edit separate from a proposed rule. They can also use **Correct it** in `Prompts.md` later.
 
 ## 5. Next steps for the owner
 
@@ -64,6 +64,6 @@ Tell them:
 
 1. Open Obsidian. The vault is already listed if they used the installer; otherwise choose **Open folder as vault** and pick this folder. `Home.md` is the front page.
 2. Open the ChatGPT desktop app, open this same folder (Ctrl+O), choose **Ask for approval**, and paste: "Read AGENTS.md. In five bullets, tell me what you know about me and my work. Then suggest one improvement to my top project." If ChatGPT describes their work correctly, both apps now share the same memory.
-3. Tomorrow, start with the **Start my day** prompt in `Prompts.md`, and end with **Wrap up**.
+3. Tomorrow, start with **Start my day** in `Prompts.md`. Try **Log it** when a project changes and **Catch me up** when you return. End with **Wrap up**.
 4. The first time they want something drafted as themselves, use **Learn my voice** in `Prompts.md`.
 5. In the first week, connect the cloud backup (the README's "Back it up to the cloud").

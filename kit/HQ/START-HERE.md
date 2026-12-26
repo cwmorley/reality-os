@@ -1,6 +1,12 @@
-# HQ: start here (about 30 minutes, one time)
+# Start here with HQ
 
-HQ is a vault: a folder of notes on your computer that an AI keeps for you. It helps you sort what you want to keep, record what happened, and gives you one next step at a time. You talk, and it does the bookkeeping. You don't need to understand how it works to use it.
+## Try it in five minutes
+
+1. Unzip HQ and open [Handoff.html](Handoff.html) in your browser. The example works offline without an account or installation.
+2. Try the fictional printer deadline. Which date can you promise someone? What would you check before making that promise?
+3. Prepare a short checkpoint. Read it as if you were coming back next week. Can you tell what still holds, what's in doubt and what to do first? You decide what to copy into a note.
+
+You can stop here. To have an AI help keep your project notes in this folder, set up HQ once.
 
 ## What you need
 - An AI desktop app that can work in a folder on your computer. Either one works:
@@ -8,8 +14,8 @@ HQ is a vault: a folder of notes on your computer that an AI keeps for you. It h
   - the **Claude desktop app**, using the **Code** tab on **Local** (needs a paid Claude plan).
 - A folder that syncs to the cloud: OneDrive, Google Drive, iCloud Drive, or Dropbox.
 
-## Setup
-1. **Unzip HQ into your synced folder,** for example `OneDrive\Documents\HQ` or `Google Drive\My Drive\HQ`. It's text only and stays tiny.
+## Setup (about 30 minutes)
+1. **Put the unzipped HQ folder in your synced folder,** for example `OneDrive\Documents\HQ` or `Google Drive\My Drive\HQ`.
 2. **Open the HQ folder in your AI app.** In ChatGPT, open Codex and point it at the HQ folder. In Claude, open the Code tab, choose your computer (not the cloud), and open the HQ folder.
 3. **Keep the default permissions.** Don't turn on full access. HQ only needs to write inside its own folder. During setup the app may ask before each edit; review each change before approving it.
 4. **Say:** `read SETUP.md and build my vault`
@@ -19,11 +25,17 @@ HQ is a vault: a folder of notes on your computer that an AI keeps for you. It h
 ## Every day
 When the reminder goes off, open HQ in your AI app and say **launch**. Do the one step it gives you, and the day counts. When you're done working, say **shutdown** plus what happened. Once a week, say **weekly**. The cheat card is in `00 Dashboard`.
 
+When you're halfway through a project, try these phrases with its name.
+
+- [Log it](_AI%20Context/Workflows.md#log-it) leaves a dated checkpoint in the project when permitted. A decision still needs your approval.
+- [Catch me up](_AI%20Context/Workflows.md#catch-me-up) shows what's changed since you last agreed where things stood.
+- [What does this change?](_AI%20Context/Workflows.md#what-does-this-change) checks which other work relies on the detail that changed. Both questions leave your notes untouched.
+
 ## Check an answer
 
 Try **Look up the current deadline and show sources. Was it approved?** Say **pin** with a note name to keep it handy for this chat. **Review changes** shows what could be saved. Read the preview before approving a change.
 
-You can also open `Note-Finder.html` in a browser and select **Try an example**. Search for **deadline**. The newer file proposes Thursday. The older one records approval for Monday. Pin both lines to compare them. You can use this page with selected text notes without an AI account. Reselect after an edit. The page keeps a snapshot until you replace or clear it.
+You can also open [Note-Finder.html](Note-Finder.html) in a browser and select **Try an example**. Search for **deadline**. The newer file proposes Thursday. The older one records approval for Monday. Pin both lines to compare them. You can use this page with selected text notes without an AI account. Reselect after an edit. The page keeps a snapshot until you replace or clear it.
 
 ## On your phone
 Make a project in your AI app called **HQ Inbox**, paste in the instructions from `PHONE-INBOX.md`, and keep using one chat in it. Throw anything at that chat during the day, by voice or text. At the computer, say "export" to it and paste the result into HQ with **absorb**.
